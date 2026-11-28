@@ -1,6 +1,6 @@
 # Terms of Service | Consu
 
-**Last updated: 16 November 2026**
+**Last updated: 28 November 2026**
 
 These Terms of Service govern your use of the Consu mobile application. By downloading, installing or using Consu you agree to these Terms. If you do not agree, do not use the app.
 
@@ -62,9 +62,9 @@ This product uses the TMDB API but is not endorsed or certified by TMDB. Game da
 
 ### 5.1 Importing from other services
 
-Consu can import your data from other services, including a TV Time export, a Letterboxd CSV export, a Goodreads CSV export, a Spotify listening-history export, a Steam profile you identify, a ListenBrainz username you connect, a list of game titles, a TV Time app cache or ratings file, and a previous Consu backup. You are responsible for ensuring you have the right to the data you import and for the accuracy of what you bring in. Reviews you import are shared like reviews you write, as set out in section 10 of our Privacy Policy, and must meet the standards in section 4.
+Consu can import your data from other services, including a TV Time export, a Letterboxd CSV export, an IMDb CSV export, a Goodreads CSV export, a StoryGraph CSV export, a Spotify listening-history export, a Steam profile you identify, a ListenBrainz username you connect, a list of game titles, a TV Time app cache or ratings file, and a previous Consu backup. You are responsible for ensuring you have the right to the data you import and for the accuracy of what you bring in. Reviews you import are shared like reviews you write, as set out in section 10 of our Privacy Policy, and must meet the standards in section 4.
 
-Consu is not affiliated with, endorsed by, or partnered with TV Time, Letterboxd, Goodreads, Amazon, Spotify, Valve/Steam, ListenBrainz or MetaBrainz. These importers depend on services outside our control and may stop working, change, or be withdrawn at any time without notice.
+Consu is not affiliated with, endorsed by, or partnered with TV Time, Letterboxd, IMDb, Goodreads, The StoryGraph, Amazon, Spotify, Valve/Steam, ListenBrainz or MetaBrainz. These importers depend on services outside our control and may stop working, change, or be withdrawn at any time without notice.
 
 ## 6. Consu Pro (paid upgrade)
 
