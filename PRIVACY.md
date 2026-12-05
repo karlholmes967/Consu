@@ -1,6 +1,6 @@
 # Consu Privacy Policy
 
-**Last updated: 28 November 2026**
+**Last updated: 4 December 2026**
 
 This Privacy Policy explains how Consu ("the app", "we", "our") collects, uses, and protects personal data when you use the Consu mobile application, and the public profile pages Consu publishes on getconsu.com.
 
@@ -143,12 +143,11 @@ Consu displays metadata sourced from the following services. Each receives only 
 | **Wikipedia** (Wikimedia Foundation) | Author and artist biographies, critical reception | https://foundation.wikimedia.org/wiki/Policy:Privacy_policy |
 | **Google Books** | Book metadata, covers | https://policies.google.com/privacy |
 | **Open Library** (Internet Archive) | Supplementary book metadata, including whether a book can be borrowed free | https://archive.org/about/terms |
-| **New York Times Books API** | Bestseller lists and book reviews | https://www.nytimes.com/privacy/privacy-policy |
 | **Deezer** | Music track and album metadata, covers, song previews, how popular an album and its songs are, and new albums from your artists | https://www.deezer.com/legal/personal-datas |
 | **MusicBrainz** | Open-source music database | https://metabrainz.org/privacy |
 | **ListenBrainz** | Listening history, only if you connect a username | https://metabrainz.org/privacy |
 | **Cover Art Archive** | Album artwork | https://metabrainz.org/privacy |
-| **Apple iTunes Search API** | Music and album metadata, chart listings, song previews | https://www.apple.com/legal/privacy/ |
+| **Apple iTunes Search API** | Music and album metadata, album and book charts, song previews | https://www.apple.com/legal/privacy/ |
 | **YouTube** (Google) | Trailer thumbnails; a trailer opens on YouTube when you tap it | https://policies.google.com/privacy |
 
 ### 4.3a How these requests reach the provider
@@ -156,7 +155,7 @@ Consu displays metadata sourced from the following services. Each receives only 
 There are two paths, and the difference matters for your IP address. Where a request is made directly by the app, that provider receives your device's IP address and standard HTTP request metadata, in the same way as if you had opened a page in a browser.
 
 - **Through the Cloudflare Worker** — every service in the table above except the ones named below. The provider sees the Worker, not your device, so it does not receive your IP address with the lookup (its image servers are a different matter: 4.3b). Cloudflare does, as described in 4.2.
-- **Directly — the Apple iTunes Search API**, because routing it through the Worker is unreliable. Apple receives only the search term, the album being looked up, or your region's two-letter store code when Consu reads the album charts — never your Firebase UID, email, display name or library.
+- **Directly — the Apple iTunes Search API**, because routing it through the Worker is unreliable. Apple receives only the search term, the album being looked up, or your region's two-letter store code when Consu reads the album or book charts — never your Firebase UID, email, display name or library.
 - **Directly — ListenBrainz**, but only if you connect a ListenBrainz account. Your ListenBrainz username is sent so your listening history can be read (about once a day while it is connected), and if you supply a ListenBrainz API token (needed only for a private profile) that token is sent with each request to prove you are entitled to it. The token is stored on your device and is never sent anywhere except ListenBrainz. Consu sends ListenBrainz nothing about your Consu account or library.
 - **YouTube** is not asked for any data; only its trailer thumbnails load, as images (4.3b).
 
@@ -164,7 +163,7 @@ There are two paths, and the difference matters for your IP address. Where a req
 
 Posters, box art, album covers, cast and author photographs, service logos, trailer thumbnails, other people's profile photos and short song previews are **loaded directly by your device from each provider's servers** while you browse — they are not proxied. The address itself is the only thing sent, but the provider's server does receive your device's IP address and standard HTTP request metadata, exactly as any website's images would.
 
-The servers involved belong to the same companies listed in 4.3 — principally TMDB, IGDB, RAWG, Steam, Nintendo, PlayStation, Xbox, Deezer, Apple, Google (Google Books covers, the New York Times' bestseller covers, YouTube thumbnails and profile photos in Firebase Storage), Open Library and the Wikimedia Foundation (author and artist photographs come from Wikimedia Commons). Their privacy policies are the ones already linked in the table above.
+The servers involved belong to the same companies listed in 4.3 — principally TMDB, IGDB, RAWG, Steam, Nintendo, PlayStation, Xbox, Deezer, Apple, Google (Google Books covers, YouTube thumbnails and profile photos in Firebase Storage), Open Library and the Wikimedia Foundation (author and artist photographs come from Wikimedia Commons). Their privacy policies are the ones already linked in the table above.
 
 A cover you set by pasting an image address (section 2.1) loads from that address on your own phone, whatever server it is on. Other people see it, on your profile in the app or on your web page, only when the address is an https address on one of these image servers: TMDB, RAWG, Open Library, Google Books, Apple, Deezer, Steam, IGDB, Nintendo, PlayStation, the Microsoft Store, the Cover Art Archive, the Internet Archive or Wikimedia; from any other address they see the catalogue's cover instead, and Consu leaves the address out of your profile. That server receives each viewer's IP address in the same way. From version 4.2 the app makes the same check on everything it reads: an image address in someone else's profile that is not on one of these servers is not loaded, and a profile photo is loaded only from Consu's own storage.
 
@@ -356,7 +355,7 @@ No system is perfectly secure. If you believe your account has been compromised,
 
 We may update this Privacy Policy to reflect changes to the app, legal requirements, or sub-processors. The "Last updated" date at the top of this document indicates when the most recent change was made. Material changes will be announced in the app before they take effect.
 
-**Earlier versions of the app.** This policy describes Consu 4.3. A phone on a version before 4.3 neither posts your episodes nor shows anyone else's. A phone still running an earlier version, yours or someone else's, behaves as that version did until it updates. A phone on a version before 4.2 sends no integrity token to the Cloudflare Worker, and loads the images in another person's profile from whatever addresses that profile names, so a profile someone had tampered with could point it at a server outside the list in section 4.3b, which would then receive that phone's IP address. A phone on a version before 4.1 keeps no second copy of the library (section 5), and on a second phone of yours it can publish your profile without your rankings until your updated phone next opens Consu. On a second phone of yours running a version before 4.0.1 it can still post about titles in a category you hide, and publish your profile without your hidden posts, so they show again in your mutuals' feeds until your updated phone next opens Consu. On other people's phones it can still let people who follow you without being followed back react to your posts, and someone on an earlier version who sends you a title stores their note with the copy beside your posts. Our security rules apply to every version: nobody else can read your posts while your profile is Private, and once your phone runs this version, nobody you have blocked can follow you, react to or reply on your posts, or send you titles.
+**Earlier versions of the app.** This policy describes Consu 4.3. A phone on a version before 4.3 neither posts your episodes nor shows anyone else's, and it reads bestseller lists and book reviews from the New York Times Books API through the Cloudflare Worker (the Worker sends the list or the title, as in section 4.2) until the New York Times closes that API in January 2027; the lists' covers load from Google's servers. A phone still running an earlier version, yours or someone else's, behaves as that version did until it updates. A phone on a version before 4.2 sends no integrity token to the Cloudflare Worker, and loads the images in another person's profile from whatever addresses that profile names, so a profile someone had tampered with could point it at a server outside the list in section 4.3b, which would then receive that phone's IP address. A phone on a version before 4.1 keeps no second copy of the library (section 5), and on a second phone of yours it can publish your profile without your rankings until your updated phone next opens Consu. On a second phone of yours running a version before 4.0.1 it can still post about titles in a category you hide, and publish your profile without your hidden posts, so they show again in your mutuals' feeds until your updated phone next opens Consu. On other people's phones it can still let people who follow you without being followed back react to your posts, and someone on an earlier version who sends you a title stores their note with the copy beside your posts. Our security rules apply to every version: nobody else can read your posts while your profile is Private, and once your phone runs this version, nobody you have blocked can follow you, react to or reply on your posts, or send you titles.
 
 ## 13. Contact
 

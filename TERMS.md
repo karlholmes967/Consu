@@ -1,6 +1,6 @@
 # Terms of Service | Consu
 
-**Last updated: 28 November 2026**
+**Last updated: 4 December 2026**
 
 These Terms of Service govern your use of the Consu mobile application. By downloading, installing or using Consu you agree to these Terms. If you do not agree, do not use the app.
 
@@ -52,7 +52,7 @@ This section says how Consu handles what people post, as the EU Digital Services
 
 ## 5. Third-party content
 
-Metadata about films, TV shows, games, books and music is supplied by third parties (including TMDB, OMDB, IGDB, RAWG, Steam, Nintendo, Microsoft/Xbox, Sony/PlayStation, Google Books, Open Library, the New York Times, Deezer, MusicBrainz, ListenBrainz, the Cover Art Archive, Wikidata, Wikipedia, the Apple iTunes Search API and YouTube). This content is provided "as is" without warranty of accuracy or completeness. Cover art and other artwork remain the property of their respective owners and are shown for identification of the title you are tracking.
+Metadata about films, TV shows, games, books and music is supplied by third parties (including TMDB, OMDB, IGDB, RAWG, Steam, Nintendo, Microsoft/Xbox, Sony/PlayStation, Google Books, Open Library, Deezer, MusicBrainz, ListenBrainz, the Cover Art Archive, Wikidata, Wikipedia, the Apple iTunes Search API, Apple Books and YouTube). This content is provided "as is" without warranty of accuracy or completeness. Cover art and other artwork remain the property of their respective owners and are shown for identification of the title you are tracking.
 
 Consu may also link you to other services, such as an Internet Archive page where a book can be borrowed. We do not control those services and are not responsible for their content or availability.
 
